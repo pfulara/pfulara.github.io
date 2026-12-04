@@ -1,6 +1,41 @@
 import type { Project } from '@/types/project';
 
 const projects: Project[] = [
+    {
+    slug: 'medusa-astro-starter',
+    title: 'Medusa.js Astro 3D Starter',
+    demoLink: 'https://astro-medusa-storefront-v2-demo.vercel.app/',
+    githubLink: 'https://github.com/pfulara/astro-medusa-storefront-v2',
+    tagline:
+      'A modern 3D e-commerce storefront starter built with Astro, Medusa.js, and Three.js.',
+    description:
+      'An open-source e-commerce storefront starter combining Astro and Medusa.js with interactive 3D product experiences powered by Three.js. It features a modular data layer with interchangeable Medusa and mock data sources, allowing developers to build and preview a fully functional storefront without requiring a running backend. Designed as a flexible foundation for modern, immersive shopping experiences.',
+    role: 'Full-stack development',
+    highlights: [
+    'Built a modern e-commerce storefront using Astro, TypeScript, and Tailwind CSS',
+    'Integrated Medusa.js v2 Store API with a modular data layer and mock data fallback',
+    'Implemented interactive 3D product visualization and sneaker customization using Three.js',
+    'Designed reusable storefront components for product listings, product details, cart, and checkout',
+    'Structured product data and 3D asset integration for scalable product customization',
+  ],
+  stack: [
+    'Astro',
+    'TypeScript',
+    'Tailwind CSS',
+    'Three.js',
+    'Medusa.js',
+    'PostgreSQL',
+    'GLTF / GLB',
+    'Vercel',
+  ],
+    images: [
+      'https://github.com/pfulara/astro-medusa-storefront-v2/blob/main/docs/screenshots/customizer.png',
+      'https://github.com/pfulara/astro-medusa-storefront-v2/blob/main/docs/screenshots/catalog.png',
+      'https://github.com/pfulara/astro-medusa-storefront-v2/blob/main/docs/screenshots/cart.png',
+      'https://github.com/pfulara/astro-medusa-storefront-v2/blob/main/docs/screenshots/checkout.png',
+    ],
+    featured: true,
+  },
   {
     slug: 'mercurjs',
     title: 'Mercurjs',
@@ -70,7 +105,7 @@ const projects: Project[] = [
       '/images/seodity/seodity-3.webp',
       '/images/seodity/seodity-4.webp',
     ],
-    featured: true,
+    featured: false,
   },
   {
     slug: 'cenntrum-meblowe',

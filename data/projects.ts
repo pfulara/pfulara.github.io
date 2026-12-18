@@ -22,6 +22,9 @@ const projects: Project[] = [
     'React',
     'TypeScript',
     'Node.js',
+    'Websockets',
+    'Vercel',
+    'Railway',
   ],
   images: [
     'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/strona-glowna.png',

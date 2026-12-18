@@ -2,6 +2,37 @@ import type { Project } from '@/types/project';
 
 const projects: Project[] = [
     {
+  slug: 'prywatka',
+  title: 'Prywatka',
+  demoLink: 'https://prywatka.vercel.app/',
+  githubLink: 'https://github.com/pfulara/prywatka',
+  tagline:
+    'A party game platform where your TV becomes the shared screen and phones become controllers.',
+  description:
+    'Prywatka is a multiplayer party game platform designed for playing together in the same room. One person opens a game room on a TV or laptop, while everyone else joins using a QR code or a short room code on their phones. No app installation or accounts required. The platform includes 12 different games, from quizzes and music guessing to drawing challenges, bluffing and team games. Players collect points across games and compete for the top spot in the evening leaderboard.',
+  role: 'Full-stack development',
+  highlights: [
+    'Built a multiplayer party game platform with a shared screen and individual phone interfaces',
+    'Implemented room creation and joining through QR codes or short room codes',
+    'Created 12 different games, including quizzes, drawing challenges, music guessing and team games',
+    'Designed synchronized game experiences across TV and mobile screens',
+    'Implemented shared scoring and an evening leaderboard',
+  ],
+  stack: [
+    'React',
+    'TypeScript',
+    'Node.js',
+  ],
+  images: [
+    'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/strona-glowna.png',
+    'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/poczekalnia.png',
+    'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/quiz-ekran.png',
+    'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/kalambury.png',
+    'https://raw.githubusercontent.com/pfulara/prywatka/main/apps/web/public/zrzuty/ranking.png',
+  ],
+  featured: true,
+},
+    {
     slug: 'medusa-astro-starter',
     title: 'Medusa.js Astro 3D Starter',
     demoLink: 'https://astro-medusa-storefront-v2-demo.vercel.app/',
@@ -70,7 +101,7 @@ const projects: Project[] = [
       '/images/mercurjs/image03.avif',
       '/images/mercurjs/image04.avif',
     ],
-    featured: true,
+    featured: false,
   },
   {
     slug: 'seodity',
